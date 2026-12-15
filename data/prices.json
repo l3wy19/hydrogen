@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "prices": [
     {
       "id": "h2",
@@ -61,25 +61,25 @@
     {
       "id": "oil",
       "name": "Ropa Brent",
-      "price": 344.0,
+      "price": 352.0,
       "unit": "PLN/bbl",
-      "change": -7.9,
+      "change": -0.2,
       "period": "30 dni",
       "color": "#06B6D4",
       "spark": [
-        385.0,
-        379.0,
-        372.0,
-        376.0,
-        371.0,
+        381.0,
+        374.0,
+        378.0,
         373.0,
-        351.0
+        375.0,
+        353.0,
+        352.0
       ],
       "source": "ICE Brent Crude"
     }
   ],
   "fx": {
     "EURPLN": 4.46,
-    "USDPLN": 4.14
+    "USDPLN": 4.16
   }
 }
